@@ -1,0 +1,146 @@
+2026/11/22 06:35:33 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/user/fashion-personalization/.venv/lib/python3.13/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/11/22 06:35:33 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/11/22 06:35:34 INFO mlflow.store.db.utils: Updating database tables
+2026/11/22 06:35:35 INFO mlflow.tracking.fluent: Experiment with name 'hm-personalization' does not exist. Creating a new experiment.
+B1         ok   warm MAP@12=0.00372 overall=0.00473 cov=0.0008 t=0.32s
+B2         ok   warm MAP@12=0.00868 overall=0.00827 cov=0.0008 t=0.3s
+C1         ok   warm MAP@12=0.00091 overall=0.00350 cov=0.5889 t=1.04s
+C2         ok   warm MAP@12=0.00615 overall=0.00657 cov=0.6182 t=1.06s
+A1         ok   warm MAP@12=0.00684 overall=0.00697 cov=0.0484 t=4.49s
+A2         ok   warm MAP@12=0.00812 overall=0.00831 cov=0.0801 t=4.77s
+A3         ok   warm MAP@12=0.00675 overall=0.00699 cov=0.0483 t=4.5s
+A4         ok   warm MAP@12=0.00782 overall=0.00762 cov=0.0452 t=4.42s
+A5         ok   warm MAP@12=0.00725 overall=0.00725 cov=0.0404 t=4.51s
+A6         ok   warm MAP@12=0.00647 overall=0.00699 cov=0.0790 t=4.59s
+A1-seed1   ok   warm MAP@12=0.00873 overall=0.00803 cov=0.0483 t=4.51s
+A2-seed1   ok   warm MAP@12=0.00904 overall=0.00868 cov=0.0800 t=4.65s
+A1-seed2   ok   warm MAP@12=0.00848 overall=0.00768 cov=0.0495 t=4.2s
+A2-seed2   ok   warm MAP@12=0.00933 overall=0.00850 cov=0.0805 t=4.82s
+A1-seed3   ok   warm MAP@12=0.00887 overall=0.00805 cov=0.0492 t=4.5s
+A2-seed3   ok   warm MAP@12=0.00832 overall=0.00809 cov=0.0801 t=4.7s
+A1-seed4   ok   warm MAP@12=0.00721 overall=0.00702 cov=0.0494 t=4.24s
+A2-seed4   ok   warm MAP@12=0.00915 overall=0.00867 cov=0.0810 t=4.65s
+                       model exp segment  n_customers  MAP@12  Recall@12  Coverage@12  Diversity@12
+Popularity (all train weeks)  B1 overall         4781 0.00473    0.01450      0.00081       0.69962
+Popularity (all train weeks)  B1    warm         2428 0.00372    0.01389      0.00081       0.69930
+Popularity (all train weeks)  B1    cold         2353 0.00577    0.01512      0.00065       0.69996
+Popularity (last train week)  B2 overall         4781 0.00827    0.02288      0.00076       0.75137
+Popularity (last train week)  B2    warm         2428 0.00868    0.02243      0.00076       0.75128
+Popularity (last train week)  B2    cold         2353 0.00786    0.02335      0.00065       0.75147
+                Item-item CF  C2 overall         4781 0.00657    0.01683      0.61817       0.74702
+                Item-item CF  C2    warm         2428 0.00615    0.01672      0.53064       0.76894
+                Item-item CF  C2    cold         2353 0.00701    0.01695      0.27104       0.72440
+                         ALS  A2 overall         4781 0.00831    0.02141      0.08007       0.66623
+                         ALS  A2    warm         2428 0.00812    0.02123      0.07554       0.64646
+                         ALS  A2    cold         2353 0.00852    0.02161      0.06149       0.68663
+{
+  "selected_als": "A2",
+  "best_popularity": "B2",
+  "best_item_cf": "C2",
+  "selection_rule": "highest warm-customer MAP@12 among ALS configs (seed runs excluded)",
+  "caveat": "configs are selected AND evaluated on the same validation week (no separate test week), so the selected config's score is optimistic",
+  "bootstrap_map12_differences": {
+    "A2_minus_B1_overall": {
+      "diff_map12": 0.0035860167479249954,
+      "ci95": [
+        0.0021766045623679633,
+        0.005123154298658962
+      ],
+      "significant": true
+    },
+    "A2_minus_B2_overall": {
+      "diff_map12": 4.03481072339857e-05,
+      "ci95": [
+        -0.0024073421657795817,
+        0.0024188037661035085
+      ],
+      "significant": false
+    },
+    "A2_minus_C2_overall": {
+      "diff_map12": 0.001744131729216539,
+      "ci95": [
+        0.0006379564817077266,
+        0.0029299404353818957
+      ],
+      "significant": true
+    },
+    "A2_minus_B1_warm": {
+      "diff_map12": 0.004397536379081056,
+      "ci95": [
+        0.002137262869383049,
+        0.006909960530034735
+      ],
+      "significant": true
+    },
+    "A2_minus_B2_warm": {
+      "diff_map12": -0.0005606997339120587,
+      "ci95": [
+        -0.003816539310214292,
+        0.002734106343996169
+      ],
+      "significant": false
+    },
+    "A2_minus_C2_warm": {
+      "diff_map12": 0.0019714452578190127,
+      "ci95": [
+        3.973855537734532e-05,
+        0.004012807959542665
+      ],
+      "significant": true
+    },
+    "A2_minus_B1_cold": {
+      "diff_map12": 0.0027486305751893755,
+      "ci95": [
+        0.001204677756325349,
+        0.004606011821752745
+      ],
+      "significant": true
+    },
+    "A2_minus_B2_cold": {
+      "diff_map12": 0.0006605538693685353,
+      "ci95": [
+        -0.0028127954933109376,
+        0.0038281079910286323
+      ],
+      "significant": false
+    },
+    "A2_minus_C2_cold": {
+      "diff_map12": 0.0015095727630258014,
+      "ci95": [
+        0.0002623948143630463,
+        0.002831024676673847
+      ],
+      "significant": true
+    }
+  },
+  "seed_robustness": {
+    "A1": {
+      "n_seeds": 5,
+      "warm_map12_mean": 0.008024427873992969,
+      "warm_map12_std": 0.0009361646759935226,
+      "overall_map12_mean": 0.007550624465775052,
+      "overall_map12_std": 0.0005272353615403777,
+      "warm_map12_values": [
+        0.006835,
+        0.008726,
+        0.008481,
+        0.008873,
+        0.007206
+      ]
+    },
+    "A2": {
+      "n_seeds": 5,
+      "warm_map12_mean": 0.008790872146330782,
+      "warm_map12_std": 0.0005388537816127276,
+      "overall_map12_mean": 0.008450942382367706,
+      "overall_map12_std": 0.00024961410378250494,
+      "warm_map12_values": [
+        0.008118,
+        0.00904,
+        0.009333,
+        0.008316,
+        0.009148
+      ]
+    }
+  }
+}
