@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+models/*
+!models/.gitkeep
+mlruns/
+mlflow.db
+.env
+docs/sources/*.pdf
+docs/sources/*.txt
+.ipynb_checkpoints/
