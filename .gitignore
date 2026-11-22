@@ -11,3 +11,4 @@ mlflow.db
 docs/sources/*.pdf
 docs/sources/*.txt
 .ipynb_checkpoints/
+docs/sources/*.html

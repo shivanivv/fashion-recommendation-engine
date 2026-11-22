@@ -10,7 +10,10 @@ const OUT = require('path').resolve(__dirname, '../../results/screenshots');
   await p.getByRole('option', { name: /· 0 purchases/ }).first().click();
   await p.waitForSelector('text=no history, shown best-sellers', { timeout: 60000 });
   console.log('zero-history badges:', await p.locator('.badge').allInnerTexts(), 'cards:', await p.locator('.card').count());
-  await p.getByText('4 · Why these products?').click(); await p.waitForTimeout(1500);
+  // wait until Streamlit has finished re-running (stale elements removed) before interacting
+  await p.waitForFunction(() => !document.querySelector('[data-testid="stStatusWidget"]'), null, { timeout: 60000 }).catch(() => {});
+  await p.waitForTimeout(2000);
+  await p.getByText('4 · Why these products?').last().click(); await p.waitForTimeout(1500);
   console.log('heading:', await p.locator('.section', { hasText: 'best-sellers for you' }).count() > 0);
   console.log('zero-history explanation shown:', await p.getByText('cold-start fallback').count() > 0);
   await p.screenshot({ path: `${OUT}/05_cold_start_customer.png`, fullPage: true });

@@ -1,25 +1,22 @@
-2026/11/22 06:35:33 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/user/fashion-personalization/.venv/lib/python3.13/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
-2026/11/22 06:35:33 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
-2026/11/22 06:35:34 INFO mlflow.store.db.utils: Updating database tables
-2026/11/22 06:35:35 INFO mlflow.tracking.fluent: Experiment with name 'hm-personalization' does not exist. Creating a new experiment.
+2026/11/22 09:14:04 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at /home/user/fashion-personalization/.venv/lib/python3.13/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
 B1         ok   warm MAP@12=0.00372 overall=0.00473 cov=0.0008 t=0.32s
-B2         ok   warm MAP@12=0.00868 overall=0.00827 cov=0.0008 t=0.3s
-C1         ok   warm MAP@12=0.00091 overall=0.00350 cov=0.5889 t=1.04s
-C2         ok   warm MAP@12=0.00615 overall=0.00657 cov=0.6182 t=1.06s
-A1         ok   warm MAP@12=0.00684 overall=0.00697 cov=0.0484 t=4.49s
-A2         ok   warm MAP@12=0.00812 overall=0.00831 cov=0.0801 t=4.77s
-A3         ok   warm MAP@12=0.00675 overall=0.00699 cov=0.0483 t=4.5s
-A4         ok   warm MAP@12=0.00782 overall=0.00762 cov=0.0452 t=4.42s
-A5         ok   warm MAP@12=0.00725 overall=0.00725 cov=0.0404 t=4.51s
-A6         ok   warm MAP@12=0.00647 overall=0.00699 cov=0.0790 t=4.59s
-A1-seed1   ok   warm MAP@12=0.00873 overall=0.00803 cov=0.0483 t=4.51s
-A2-seed1   ok   warm MAP@12=0.00904 overall=0.00868 cov=0.0800 t=4.65s
+B2         ok   warm MAP@12=0.00868 overall=0.00827 cov=0.0008 t=0.36s
+C1         ok   warm MAP@12=0.00091 overall=0.00350 cov=0.5889 t=1.24s
+C2         ok   warm MAP@12=0.00615 overall=0.00657 cov=0.6182 t=1.39s
+A1         ok   warm MAP@12=0.00684 overall=0.00697 cov=0.0484 t=4.27s
+A2         ok   warm MAP@12=0.00812 overall=0.00831 cov=0.0801 t=4.42s
+A3         ok   warm MAP@12=0.00675 overall=0.00699 cov=0.0483 t=4.26s
+A4         ok   warm MAP@12=0.00782 overall=0.00762 cov=0.0452 t=4.28s
+A5         ok   warm MAP@12=0.00725 overall=0.00725 cov=0.0404 t=4.08s
+A6         ok   warm MAP@12=0.00647 overall=0.00699 cov=0.0790 t=4.15s
+A1-seed1   ok   warm MAP@12=0.00873 overall=0.00803 cov=0.0483 t=4.07s
+A2-seed1   ok   warm MAP@12=0.00904 overall=0.00868 cov=0.0800 t=4.48s
 A1-seed2   ok   warm MAP@12=0.00848 overall=0.00768 cov=0.0495 t=4.2s
-A2-seed2   ok   warm MAP@12=0.00933 overall=0.00850 cov=0.0805 t=4.82s
-A1-seed3   ok   warm MAP@12=0.00887 overall=0.00805 cov=0.0492 t=4.5s
-A2-seed3   ok   warm MAP@12=0.00832 overall=0.00809 cov=0.0801 t=4.7s
-A1-seed4   ok   warm MAP@12=0.00721 overall=0.00702 cov=0.0494 t=4.24s
-A2-seed4   ok   warm MAP@12=0.00915 overall=0.00867 cov=0.0810 t=4.65s
+A2-seed2   ok   warm MAP@12=0.00933 overall=0.00850 cov=0.0805 t=4.3s
+A1-seed3   ok   warm MAP@12=0.00887 overall=0.00805 cov=0.0492 t=4.24s
+A2-seed3   ok   warm MAP@12=0.00832 overall=0.00809 cov=0.0801 t=4.32s
+A1-seed4   ok   warm MAP@12=0.00721 overall=0.00702 cov=0.0494 t=4.19s
+A2-seed4   ok   warm MAP@12=0.00915 overall=0.00867 cov=0.0810 t=4.35s
                        model exp segment  n_customers  MAP@12  Recall@12  Coverage@12  Diversity@12
 Popularity (all train weeks)  B1 overall         4781 0.00473    0.01450      0.00081       0.69962
 Popularity (all train weeks)  B1    warm         2428 0.00372    0.01389      0.00081       0.69930
