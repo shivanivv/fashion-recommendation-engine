@@ -1,0 +1,13 @@
+{
+  "n_questions": 10,
+  "pool_size": 50,
+  "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+  "avg_groundedness": 3.7,
+  "avg_relevance": 3.0,
+  "answers_with_unsupported_details": 6,
+  "answers_auto_flagged": 2,
+  "answers_with_invented_article_ids": 0,
+  "avg_latency_s": 18.782999999999998,
+  "weak_retrieval_questions(max_sim<0.15)": 0,
+  "scorer": "Claude (AI coding assistant) applying the rubric in src/rag_evaluation.py after reading each answer against the full retrieved product text; NOT yet verified by a human"
+}

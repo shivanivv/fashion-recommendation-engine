@@ -1,0 +1,566 @@
+[
+  {
+    "question": "What could I wear to a winter wedding?",
+    "customer_id": "16a3f90799ea5dc6fda16f3551180eaecfaea9560d8b3f556c0bdef18c0bea30",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0817657001",
+        "prod_name": "Party slurp pants",
+        "type": "Leggings/Tights",
+        "colour": "Grey",
+        "similarity": 0.455
+      },
+      {
+        "article_id": "0891542001",
+        "prod_name": "Toya Dress",
+        "type": "Dress",
+        "colour": "Black",
+        "similarity": 0.404
+      },
+      {
+        "article_id": "0905070001",
+        "prod_name": "Nancy",
+        "type": "Top",
+        "colour": "Light Beige",
+        "similarity": 0.362
+      },
+      {
+        "article_id": "0820032005",
+        "prod_name": "Stephanie",
+        "type": "Top",
+        "colour": "Dark Orange",
+        "similarity": 0.329
+      }
+    ],
+    "max_similarity": 0.455,
+    "answer": "For a winter wedding, you might consider wearing the [Toya Dress] - its knee-length design and airy weave make it perfect for a formal yet cozy look. The [Party Slurp Pants] would also complement the dress nicely, adding a touch of sparkle and style. Both pieces can be styled with a pair of heels and a clutch for a polished appearance.",
+    "latency_s": 17.79,
+    "auto": {
+      "cited_ids": [],
+      "retrieved_ids_cited": [],
+      "ungrounded_ids": [],
+      "unsupported_terms": [
+        "heels",
+        "clutch"
+      ],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Party slurp pants",
+        "Toya Dress"
+      ],
+      "acknowledges_limits": false,
+      "grounded": false
+    }
+  },
+  {
+    "question": "Suggest a casual weekend outfit.",
+    "customer_id": "c49138adc22d1d0aa49e7573527b0c8078ef15fdf29476142445a186385deab7",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0736923010",
+        "prod_name": "Dusk Padded T-shirt",
+        "type": "Bra",
+        "colour": "Dark Purple",
+        "similarity": 0.398
+      },
+      {
+        "article_id": "0736923003",
+        "prod_name": "Dusk Padded T-shirt",
+        "type": "Bra",
+        "colour": "Black",
+        "similarity": 0.394
+      },
+      {
+        "article_id": "0736923011",
+        "prod_name": "Dusk Padded T-shirt",
+        "type": "Bra",
+        "colour": "Light Pink",
+        "similarity": 0.388
+      },
+      {
+        "article_id": "0736923009",
+        "prod_name": "Dusk Padded T-shirt",
+        "type": "Bra",
+        "colour": "White",
+        "similarity": 0.383
+      }
+    ],
+    "max_similarity": 0.398,
+    "answer": "Casual weekend outfit suggestion: A light pink Dusk Padded T-shirt paired with a dark purple Dusk Padded T-shirt underneath, both in solid colors. The Dusk Padded T-shirts provide good support and shape, making them perfect for a relaxed day out. The combination of light and dark shades adds a pop of color without being too bold.",
+    "latency_s": 16.84,
+    "auto": {
+      "cited_ids": [],
+      "retrieved_ids_cited": [],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Dusk Padded T-shirt",
+        "Dusk Padded T-shirt",
+        "Dusk Padded T-shirt",
+        "Dusk Padded T-shirt"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "What would work for a summer holiday?",
+    "customer_id": "17658691254d70655ec0439aadbf1a41f25ca1ec49c55c138a84a96bf11e1320",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0844409002",
+        "prod_name": "Sporty Spice PRICE Swimsuit",
+        "type": "Swimsuit",
+        "colour": "Blue",
+        "similarity": 0.178
+      },
+      {
+        "article_id": "0844409003",
+        "prod_name": "Sporty Spice PRICE Swimsuit",
+        "type": "Swimsuit",
+        "colour": "Light Pink",
+        "similarity": 0.173
+      },
+      {
+        "article_id": "0824118001",
+        "prod_name": "Take a Hike Unpad Swimsuit",
+        "type": "Swimsuit",
+        "colour": "Black",
+        "similarity": 0.148
+      },
+      {
+        "article_id": "0896152003",
+        "prod_name": "Amelie",
+        "type": "T-shirt",
+        "colour": "Blue",
+        "similarity": 0.127
+      }
+    ],
+    "max_similarity": 0.178,
+    "answer": "For a summer holiday, consider combining the [0844409002] Sporty Spice Price Swimsuit with the [0896152003] Amelie T-shirt. The striped swimsuit adds a fun, summer vibe while the blue Amelie t-shirt provides a cool, comfortable layer underneath. Both pieces are fully lined and offer medium coverage, making them ideal for a variety of activities during your holiday.",
+    "latency_s": 22.51,
+    "auto": {
+      "cited_ids": [
+        "0844409002",
+        "0896152003"
+      ],
+      "retrieved_ids_cited": [
+        "0844409002",
+        "0896152003"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Sporty Spice PRICE Swimsuit",
+        "Sporty Spice PRICE Swimsuit",
+        "Amelie"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "I need something suitable for a business meeting.",
+    "customer_id": "a63494b9a52392a66e6398e65b8a3510bca9e90811042f12faa7911f579b84ca",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0874064001",
+        "prod_name": "Pineapple jumpsuit",
+        "type": "Jumpsuit/Playsuit",
+        "colour": "Light Beige",
+        "similarity": 0.179
+      },
+      {
+        "article_id": "0817361007",
+        "prod_name": "Sun",
+        "type": "Dress",
+        "colour": "Dark Pink",
+        "similarity": 0.169
+      },
+      {
+        "article_id": "0859424001",
+        "prod_name": "Sandra Dress",
+        "type": "Dress",
+        "colour": "Light Pink",
+        "similarity": 0.166
+      },
+      {
+        "article_id": "0865520002",
+        "prod_name": "Luca",
+        "type": "Dress",
+        "colour": "Light Purple",
+        "similarity": 0.165
+      }
+    ],
+    "max_similarity": 0.179,
+    "answer": "For a business meeting, opt for the [0874064001] Pineapple jumpsuit. Its airy viscose and linen blend makes it comfortable yet professional, while the solid color and deep V-neck complement a formal attire. The detachable tie belt adds a touch of sophistication.",
+    "latency_s": 16.12,
+    "auto": {
+      "cited_ids": [
+        "0874064001"
+      ],
+      "retrieved_ids_cited": [
+        "0874064001"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Pineapple jumpsuit"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "Suggest a comfortable everyday look.",
+    "customer_id": "70451205ceaea3f19e52211a2df5e5b6d271ff024a9ea58d8d6bd0678bae26e5",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0817361007",
+        "prod_name": "Sun",
+        "type": "Dress",
+        "colour": "Dark Pink",
+        "similarity": 0.363
+      },
+      {
+        "article_id": "0915523001",
+        "prod_name": "Saint",
+        "type": "Dress",
+        "colour": "Light Beige",
+        "similarity": 0.332
+      },
+      {
+        "article_id": "0921906001",
+        "prod_name": "Spring",
+        "type": "Dress",
+        "colour": "Black",
+        "similarity": 0.332
+      },
+      {
+        "article_id": "0921906003",
+        "prod_name": "Spring",
+        "type": "Dress",
+        "colour": "Black",
+        "similarity": 0.326
+      }
+    ],
+    "max_similarity": 0.363,
+    "answer": "A comfortable everyday look can be achieved with a relaxed Spring Dress [0921906003] in black, featuring a solid design with a gathered seam at the hips and above the hem. This dress offers a relaxed fit and is unlined, making it ideal for everyday wear. The gathered detail adds a touch of comfort and style.",
+    "latency_s": 17.58,
+    "auto": {
+      "cited_ids": [
+        "0921906003"
+      ],
+      "retrieved_ids_cited": [
+        "0921906003"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Spring",
+        "Spring"
+      ],
+      "acknowledges_limits": true,
+      "grounded": true
+    }
+  },
+  {
+    "question": "What should I wear to the gym?",
+    "customer_id": "6ea475255174c6a32c4d65b669b85a810446d2a02f1955712b42757830903486",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0803757004",
+        "prod_name": "Bradley.",
+        "type": "Trousers",
+        "colour": "Dark Grey",
+        "similarity": 0.382
+      },
+      {
+        "article_id": "0905957001",
+        "prod_name": "Apollo seamless HW tights",
+        "type": "Leggings/Tights",
+        "colour": "Black",
+        "similarity": 0.38
+      },
+      {
+        "article_id": "0547780003",
+        "prod_name": "Basic sweatpants",
+        "type": "Trousers",
+        "colour": "Grey",
+        "similarity": 0.377
+      },
+      {
+        "article_id": "0918292001",
+        "prod_name": "STRONG HW seamless tights",
+        "type": "Leggings/Tights",
+        "colour": "Black",
+        "similarity": 0.372
+      }
+    ],
+    "max_similarity": 0.382,
+    "answer": "For the gym, you should pair the [Bradley] trousers with the [Apollo seamless HW tights]. The Bradley trousers provide a comfortable and supportive fit, while the Apollo seamless HW tights offer excellent support and mobility. Both garments are designed for maximum comfort and ease of movement during your workout.",
+    "latency_s": 15.02,
+    "auto": {
+      "cited_ids": [],
+      "retrieved_ids_cited": [],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Apollo seamless HW tights"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "I'm going to a birthday party tonight, any ideas?",
+    "customer_id": "b11ac49f665da69edc8cbf08234a0e667689c9674c8c6602cf69953fc2b5f101",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0677930037",
+        "prod_name": "Queen Sweater",
+        "type": "Sweater",
+        "colour": "Light Orange",
+        "similarity": 0.157
+      },
+      {
+        "article_id": "0893133001",
+        "prod_name": "Osman crew",
+        "type": "Sweater",
+        "colour": "Off White",
+        "similarity": 0.145
+      },
+      {
+        "article_id": "0677930023",
+        "prod_name": "Queen Sweater",
+        "type": "Sweater",
+        "colour": "White",
+        "similarity": 0.139
+      },
+      {
+        "article_id": "0677930066",
+        "prod_name": "Queen Sweater",
+        "type": "Sweater",
+        "colour": "Black",
+        "similarity": 0.135
+      }
+    ],
+    "max_similarity": 0.157,
+    "answer": "For your birthday party tonight, consider wearing a light orange Queen Sweater [0677930037] with white embroidery. It's perfect for a casual yet stylish look suitable for a party setting. The Queen Sweater features a light weight and ribbed fabric, making it comfortable and versatile. Additionally, the white embroidery adds a touch of elegance without overpowering the outfit.",
+    "latency_s": 18.05,
+    "auto": {
+      "cited_ids": [
+        "0677930037"
+      ],
+      "retrieved_ids_cited": [
+        "0677930037"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [
+        "white -> 0677930037"
+      ],
+      "names_mentioned": [
+        "Queen Sweater",
+        "Queen Sweater",
+        "Queen Sweater"
+      ],
+      "acknowledges_limits": false,
+      "grounded": false
+    }
+  },
+  {
+    "question": "What can I wear on a rainy autumn day?",
+    "customer_id": "18daf3e7b0c301a4a359fe32f2b75e3e158c1aca9fe6e2d730adec1623501a56",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0610776072",
+        "prod_name": "Tilly (1)",
+        "type": "T-shirt",
+        "colour": "Light Turquoise",
+        "similarity": 0.378
+      },
+      {
+        "article_id": "0874754002",
+        "prod_name": "Alexion sweater",
+        "type": "Sweater",
+        "colour": "Green",
+        "similarity": 0.372
+      },
+      {
+        "article_id": "0610776002",
+        "prod_name": "Tilly (1)",
+        "type": "T-shirt",
+        "colour": "Black",
+        "similarity": 0.37
+      },
+      {
+        "article_id": "0610776001",
+        "prod_name": "Tilly (1)",
+        "type": "T-shirt",
+        "colour": "White",
+        "similarity": 0.368
+      }
+    ],
+    "max_similarity": 0.378,
+    "answer": "For a rainy autumn day, you could pair the [0610776001] Tilly (1) T-shirt - it's light and breathable, perfect for keeping cool during a rain shower. You can also layer it over the [0874754002] Alexion sweater - it has a relaxed fit and is made from a soft, fine knit with recycled polyester, making it cozy and stylish. Lastly, add a pair of [0610776002] Tilly (1) T-shirts underneath for extra warmth and comfort.",
+    "latency_s": 25.85,
+    "auto": {
+      "cited_ids": [
+        "0610776001",
+        "0610776002",
+        "0874754002"
+      ],
+      "retrieved_ids_cited": [
+        "0610776001",
+        "0610776002",
+        "0874754002"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Tilly (1)",
+        "Alexion sweater",
+        "Tilly (1)",
+        "Tilly (1)"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "Suggest something cosy for a night in.",
+    "customer_id": "33bff4c513734ed5008553ab97e0a479d7fe1bf61b5368747a6a97effef37727",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0730683054",
+        "prod_name": "HAVANA HW tights",
+        "type": "Leggings/Tights",
+        "colour": "Dark Grey",
+        "similarity": 0.182
+      },
+      {
+        "article_id": "0918292004",
+        "prod_name": "STRONG HW seamless tights",
+        "type": "Leggings/Tights",
+        "colour": "Greenish Khaki",
+        "similarity": 0.171
+      },
+      {
+        "article_id": "0882902001",
+        "prod_name": "Orange Push Bralette",
+        "type": "Bra",
+        "colour": "Black",
+        "similarity": 0.168
+      },
+      {
+        "article_id": "0918292011",
+        "prod_name": "STRONG HW seamless tights",
+        "type": "Leggings/Tights",
+        "colour": "White",
+        "similarity": 0.162
+      }
+    ],
+    "max_similarity": 0.182,
+    "answer": "For a cozy night in, consider combining the [0730683054] HAVANA HW tights with the [0882902001] Orange Push Bralette. The Havana tights provide warmth and comfort, while the Orange Push Bralette adds a touch of color and style. Together, they create a complete outfit that is both stylish and warm.",
+    "latency_s": 19.76,
+    "auto": {
+      "cited_ids": [
+        "0730683054",
+        "0882902001"
+      ],
+      "retrieved_ids_cited": [
+        "0730683054",
+        "0882902001"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "HAVANA HW tights",
+        "Orange Push Bralette"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "What would be good for a first date at a restaurant?",
+    "customer_id": "db52849926baf4c5726c69483d7e68c7a5ea3dd3dbdc68ebfe88b5d8391de669",
+    "pool_size": 50,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0892850001",
+        "prod_name": "Malva dress",
+        "type": "Dress",
+        "colour": "Dark Red",
+        "similarity": 0.159
+      },
+      {
+        "article_id": "0859136002",
+        "prod_name": "Manchester dress",
+        "type": "Dress",
+        "colour": "Black",
+        "similarity": 0.154
+      },
+      {
+        "article_id": "0912100003",
+        "prod_name": "Elizabeth dress",
+        "type": "Dress",
+        "colour": "Red",
+        "similarity": 0.149
+      },
+      {
+        "article_id": "0825585007",
+        "prod_name": "Jennifer trouser",
+        "type": "Trousers",
+        "colour": "Greenish Khaki",
+        "similarity": 0.145
+      }
+    ],
+    "max_similarity": 0.159,
+    "answer": "For a first date at a restaurant, a classic and elegant option is the [0892850001] Malva dress. Its dark red color and solid pattern make it both stylish and sophisticated, perfect for a formal setting. The dress features a knee-length design, making it suitable for a dining experience. Additionally, its unlined construction ensures comfort during the meal.",
+    "latency_s": 18.31,
+    "auto": {
+      "cited_ids": [
+        "0892850001"
+      ],
+      "retrieved_ids_cited": [
+        "0892850001"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Malva dress"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  }
+]

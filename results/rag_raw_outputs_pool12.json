@@ -1,0 +1,580 @@
+[
+  {
+    "question": "What could I wear to a winter wedding?",
+    "customer_id": "16a3f90799ea5dc6fda16f3551180eaecfaea9560d8b3f556c0bdef18c0bea30",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0905070001",
+        "prod_name": "Nancy",
+        "type": "Top",
+        "colour": "Light Beige",
+        "similarity": 0.362
+      },
+      {
+        "article_id": "0843940001",
+        "prod_name": "Babette 2-pack",
+        "type": "Leggings/Tights",
+        "colour": "Black",
+        "similarity": 0.319
+      },
+      {
+        "article_id": "0810169002",
+        "prod_name": "Superskinny (D)",
+        "type": "Trousers",
+        "colour": "Dark Blue",
+        "similarity": 0.315
+      },
+      {
+        "article_id": "0810169017",
+        "prod_name": "Superskinny (D)",
+        "type": "Trousers",
+        "colour": "Black",
+        "similarity": 0.302
+      }
+    ],
+    "max_similarity": 0.362,
+    "answer": "For a winter wedding, you might consider combining the Superskinny trousers in dark blue denim with the Nancy top in light beige striped jersey. The Superskinny trousers provide a sleek, stylish look while keeping you warm, and the Nancy top adds a touch of elegance. Both garments are made from soft, organic cotton and feature wide panels at the waist for a comfortable fit over your tummy. Together, they create a cohesive and fashionable ensemble perfect for a winter wedding.",
+    "latency_s": 21.1,
+    "auto": {
+      "cited_ids": [],
+      "retrieved_ids_cited": [],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [
+        "blue -> 0905070001"
+      ],
+      "names_mentioned": [
+        "Nancy"
+      ],
+      "acknowledges_limits": false,
+      "grounded": false
+    }
+  },
+  {
+    "question": "Suggest a casual weekend outfit.",
+    "customer_id": "c49138adc22d1d0aa49e7573527b0c8078ef15fdf29476142445a186385deab7",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0736923003",
+        "prod_name": "Dusk Padded T-shirt",
+        "type": "Bra",
+        "colour": "Black",
+        "similarity": 0.394
+      },
+      {
+        "article_id": "0736923009",
+        "prod_name": "Dusk Padded T-shirt",
+        "type": "Bra",
+        "colour": "White",
+        "similarity": 0.383
+      },
+      {
+        "article_id": "0700701001",
+        "prod_name": "OP T-shirt Milano",
+        "type": "Unknown",
+        "colour": "Light Beige",
+        "similarity": 0.338
+      },
+      {
+        "article_id": "0685816002",
+        "prod_name": "RONNY REG RN T-SHIRT",
+        "type": "T-shirt",
+        "colour": "Black",
+        "similarity": 0.321
+      }
+    ],
+    "max_similarity": 0.394,
+    "answer": "Casual weekend outfit suggestion: \n- [0736923009] Dusk Padded T-shirt - for comfort and style, this black solid microfibre bra provides good support while looking chic.\n- [0700701001] OP T-shirt Milano - for a classic look, this light beige microfibre t-shirt is versatile and comfortable.\n- [0685816002] RONNY REG RN T-SHIRT - for a relaxed yet stylish touch, this black soft cotton jersey t-shirt adds a touch of sophistication to your outfit.",
+    "latency_s": 26.13,
+    "auto": {
+      "cited_ids": [
+        "0685816002",
+        "0700701001",
+        "0736923009"
+      ],
+      "retrieved_ids_cited": [
+        "0685816002",
+        "0700701001",
+        "0736923009"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Dusk Padded T-shirt",
+        "Dusk Padded T-shirt",
+        "OP T-shirt Milano",
+        "RONNY REG RN T-SHIRT"
+      ],
+      "acknowledges_limits": true,
+      "grounded": true
+    }
+  },
+  {
+    "question": "What would work for a summer holiday?",
+    "customer_id": "17658691254d70655ec0439aadbf1a41f25ca1ec49c55c138a84a96bf11e1320",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0844409002",
+        "prod_name": "Sporty Spice PRICE Swimsuit",
+        "type": "Swimsuit",
+        "colour": "Blue",
+        "similarity": 0.178
+      },
+      {
+        "article_id": "0630994004",
+        "prod_name": "Simple as that Padded Swimsuit",
+        "type": "Swimsuit",
+        "colour": "Black",
+        "similarity": 0.103
+      },
+      {
+        "article_id": "0923460001",
+        "prod_name": "Pong pleated",
+        "type": "Skirt",
+        "colour": "Dark Orange",
+        "similarity": 0.091
+      },
+      {
+        "article_id": "0751471043",
+        "prod_name": "Pluto RW slacks (1)",
+        "type": "Trousers",
+        "colour": "Black",
+        "similarity": 0.078
+      }
+    ],
+    "max_similarity": 0.178,
+    "answer": "For a summer holiday, consider combining the [0844409002] Sporty Spice Price Swimsuit with the [0923460001] Pong Pleated Skirt. The Sporty Spice swimsuit is perfect for a beach vacation, offering a stylish and comfortable option for swimming and lounging. The Pong Pleated Skirt complements the swimsuit, adding a touch of elegance and comfort to your summer wardrobe. Both pieces are versatile and suitable for various activities during your holiday.",
+    "latency_s": 23.84,
+    "auto": {
+      "cited_ids": [
+        "0844409002",
+        "0923460001"
+      ],
+      "retrieved_ids_cited": [
+        "0844409002",
+        "0923460001"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Sporty Spice PRICE Swimsuit",
+        "Pong pleated"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "I need something suitable for a business meeting.",
+    "customer_id": "a63494b9a52392a66e6398e65b8a3510bca9e90811042f12faa7911f579b84ca",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0865520002",
+        "prod_name": "Luca",
+        "type": "Dress",
+        "colour": "Light Purple",
+        "similarity": 0.165
+      },
+      {
+        "article_id": "0865943001",
+        "prod_name": "Sienna Dress",
+        "type": "Dress",
+        "colour": "Dark Blue",
+        "similarity": 0.135
+      },
+      {
+        "article_id": "0878013001",
+        "prod_name": "Florida",
+        "type": "Dress",
+        "colour": "Black",
+        "similarity": 0.127
+      },
+      {
+        "article_id": "0863001001",
+        "prod_name": "Maria",
+        "type": "Dress",
+        "colour": "Black",
+        "similarity": 0.123
+      }
+    ],
+    "max_similarity": 0.165,
+    "answer": "For a business meeting, opt for the [0865943001] Sienna Dress. It's a short, dark blue jersey dress with a V-neck and narrow shoulder straps, making it both stylish and professional. The soft material and gathered waist add a touch of elegance without being too casual.",
+    "latency_s": 15.22,
+    "auto": {
+      "cited_ids": [
+        "0865943001"
+      ],
+      "retrieved_ids_cited": [
+        "0865943001"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Sienna Dress"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "Suggest a comfortable everyday look.",
+    "customer_id": "70451205ceaea3f19e52211a2df5e5b6d271ff024a9ea58d8d6bd0678bae26e5",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0921906003",
+        "prod_name": "Spring",
+        "type": "Dress",
+        "colour": "Black",
+        "similarity": 0.326
+      },
+      {
+        "article_id": "0913688003",
+        "prod_name": "Penelope",
+        "type": "Blouse",
+        "colour": "Beige",
+        "similarity": 0.241
+      },
+      {
+        "article_id": "0933706001",
+        "prod_name": "Penelope Denim Price Item",
+        "type": "Blouse",
+        "colour": "Blue",
+        "similarity": 0.235
+      },
+      {
+        "article_id": "0896152001",
+        "prod_name": "Amelie",
+        "type": "T-shirt",
+        "colour": "Off White",
+        "similarity": 0.218
+      }
+    ],
+    "max_similarity": 0.326,
+    "answer": "A comfortable everyday look can be achieved with a relaxed [Spring. Dress] [0921906003] paired with a [Penelope. Blouse] [0913688003]. The dress offers a relaxed fit with gathered seams at the hips and above the hem, making it comfortable for everyday wear. The blouse adds a touch of elegance with its straight-cut design and wide, buttoned cuffs, complementing the dress's relaxed silhouette. Both pieces are made from breathable fabrics, ensuring comfort throughout the day.",
+    "latency_s": 24.22,
+    "auto": {
+      "cited_ids": [
+        "0913688003",
+        "0921906003"
+      ],
+      "retrieved_ids_cited": [
+        "0913688003",
+        "0921906003"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Spring",
+        "Penelope"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "What should I wear to the gym?",
+    "customer_id": "6ea475255174c6a32c4d65b669b85a810446d2a02f1955712b42757830903486",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0111593001",
+        "prod_name": "Support 40 den 1p Tights",
+        "type": "Underwear Tights",
+        "colour": "Black",
+        "similarity": 0.323
+      },
+      {
+        "article_id": "0915529001",
+        "prod_name": "Liliana",
+        "type": "Sweater",
+        "colour": "Beige",
+        "similarity": 0.32
+      },
+      {
+        "article_id": "0866731003",
+        "prod_name": "LANA seamless HW tigths",
+        "type": "Leggings/Tights",
+        "colour": "Light Beige",
+        "similarity": 0.308
+      },
+      {
+        "article_id": "0800691007",
+        "prod_name": "Claudine rib t-shirt",
+        "type": "T-shirt",
+        "colour": "White",
+        "similarity": 0.293
+      }
+    ],
+    "max_similarity": 0.323,
+    "answer": "For the gym, you should pair the [0800691007] Claudine rib t-shirt - it's perfect for a fitted look that will keep you cool during your workout. Additionally, layer up with the [0111593001] Support 40 den 1p Tights - they'll shape your tummy, thighs, and calves while encouraging blood circulation. Lastly, add the [0866731003] LANA seamless HW tights - they're designed with the minimum number of seams for a more comfortable fit and increased mobility, making them ideal for your gym routine.",
+    "latency_s": 27.78,
+    "auto": {
+      "cited_ids": [
+        "0111593001",
+        "0800691007",
+        "0866731003"
+      ],
+      "retrieved_ids_cited": [
+        "0111593001",
+        "0800691007",
+        "0866731003"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Support 40 den 1p Tights",
+        "Claudine rib t-shirt"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "I'm going to a birthday party tonight, any ideas?",
+    "customer_id": "b11ac49f665da69edc8cbf08234a0e667689c9674c8c6602cf69953fc2b5f101",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0677930023",
+        "prod_name": "Queen Sweater",
+        "type": "Sweater",
+        "colour": "White",
+        "similarity": 0.139
+      },
+      {
+        "article_id": "0841383002",
+        "prod_name": "Vanessa 2-pack",
+        "type": "Vest top",
+        "colour": "Black",
+        "similarity": 0.082
+      },
+      {
+        "article_id": "0717490070",
+        "prod_name": "Cat Tee.",
+        "type": "T-shirt",
+        "colour": "Black",
+        "similarity": 0.065
+      },
+      {
+        "article_id": "0717490008",
+        "prod_name": "Cat Tee.",
+        "type": "T-shirt",
+        "colour": "Pink",
+        "similarity": 0.063
+      }
+    ],
+    "max_similarity": 0.139,
+    "answer": "For a birthday party, consider mixing up your style with a Queen Sweater and a Cat Tee. The Queen Sweater adds a touch of elegance, while the Cat Tee offers a fun, casual option. Both are versatile enough to wear to the party.",
+    "latency_s": 12.13,
+    "auto": {
+      "cited_ids": [],
+      "retrieved_ids_cited": [],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Queen Sweater",
+        "Cat Tee.",
+        "Cat Tee."
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "What can I wear on a rainy autumn day?",
+    "customer_id": "18daf3e7b0c301a4a359fe32f2b75e3e158c1aca9fe6e2d730adec1623501a56",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0610776002",
+        "prod_name": "Tilly (1)",
+        "type": "T-shirt",
+        "colour": "Black",
+        "similarity": 0.37
+      },
+      {
+        "article_id": "0832307003",
+        "prod_name": "Notre Dame(1)",
+        "type": "Blazer",
+        "colour": "Black",
+        "similarity": 0.329
+      },
+      {
+        "article_id": "0827968021",
+        "prod_name": "Antonia heavy t-shirt",
+        "type": "T-shirt",
+        "colour": "Purple",
+        "similarity": 0.297
+      },
+      {
+        "article_id": "0827968003",
+        "prod_name": "Antonia heavy t-shirt",
+        "type": "T-shirt",
+        "colour": "Light Pink",
+        "similarity": 0.288
+      }
+    ],
+    "max_similarity": 0.37,
+    "answer": "For a rainy autumn day, you could pair the [0610776002] Tilly (1) T-shirt with the [0827968003] Antonia heavy t-shirt. The Tilly is perfect for a casual look, while the Antonia provides warmth and comfort. Both are suitable for layering under a blazer for added protection from the rain.",
+    "latency_s": 18.18,
+    "auto": {
+      "cited_ids": [
+        "0610776002",
+        "0827968003"
+      ],
+      "retrieved_ids_cited": [
+        "0610776002",
+        "0827968003"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Tilly (1)",
+        "Antonia heavy t-shirt",
+        "Antonia heavy t-shirt"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "Suggest something cosy for a night in.",
+    "customer_id": "33bff4c513734ed5008553ab97e0a479d7fe1bf61b5368747a6a97effef37727",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0918292004",
+        "prod_name": "STRONG HW seamless tights",
+        "type": "Leggings/Tights",
+        "colour": "Greenish Khaki",
+        "similarity": 0.171
+      },
+      {
+        "article_id": "0918292001",
+        "prod_name": "STRONG HW seamless tights",
+        "type": "Leggings/Tights",
+        "colour": "Black",
+        "similarity": 0.162
+      },
+      {
+        "article_id": "0868823007",
+        "prod_name": "Strong seamless v-neck bralett",
+        "type": "Top",
+        "colour": "Greenish Khaki",
+        "similarity": 0.146
+      },
+      {
+        "article_id": "0915292001",
+        "prod_name": "Lana seamless cropped ls",
+        "type": "Top",
+        "colour": "Black",
+        "similarity": 0.146
+      }
+    ],
+    "max_similarity": 0.171,
+    "answer": "For a cozy night in, consider wearing these:\n\n- [0918292004] STRONG HW seamless tights - They provide warmth and comfort with their fast-drying fabric and high waist design.\n- [0868823007] Strong seamless v-neck bralette - This sports bralette adds a touch of elegance while keeping you warm.\n- [0915292001] Lana seamless cropped ls - This cropped top offers a snug fit and light support, perfect for a night out.",
+    "latency_s": 24.29,
+    "auto": {
+      "cited_ids": [
+        "0868823007",
+        "0915292001",
+        "0918292004"
+      ],
+      "retrieved_ids_cited": [
+        "0868823007",
+        "0915292001",
+        "0918292004"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "STRONG HW seamless tights",
+        "STRONG HW seamless tights",
+        "Strong seamless v-neck bralett",
+        "Lana seamless cropped ls"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  },
+  {
+    "question": "What would be good for a first date at a restaurant?",
+    "customer_id": "db52849926baf4c5726c69483d7e68c7a5ea3dd3dbdc68ebfe88b5d8391de669",
+    "pool_size": 12,
+    "llm": "transformers: Qwen/Qwen2.5-1.5B-Instruct",
+    "retrieved": [
+      {
+        "article_id": "0903773001",
+        "prod_name": "Minami",
+        "type": "Top",
+        "colour": "Black",
+        "similarity": 0.138
+      },
+      {
+        "article_id": "0825585001",
+        "prod_name": "Jennifer trouser",
+        "type": "Trousers",
+        "colour": "Black",
+        "similarity": 0.13
+      },
+      {
+        "article_id": "0863646001",
+        "prod_name": "Matey",
+        "type": "Sweater",
+        "colour": "Black",
+        "similarity": 0.115
+      },
+      {
+        "article_id": "0855080009",
+        "prod_name": "Frida push up seamless",
+        "type": "Unknown",
+        "colour": "Dark Purple",
+        "similarity": 0.099
+      }
+    ],
+    "max_similarity": 0.138,
+    "answer": "For a first date at a restaurant, a classic and versatile option would be the [0903773001] Minami. Top. This fitted top in ribbed jersey is perfect for a casual yet stylish look. It's both comfortable and flattering, making it ideal for a first date where you want to make a good impression without being too formal.\n\nThe [0855080009] Frida push up seamless would also work well. This non-wired push-up bra is designed for comfort and a seamless feel, which is great for a first date where you might want to focus on your appearance rather than your undergarments.",
+    "latency_s": 27.72,
+    "auto": {
+      "cited_ids": [
+        "0855080009",
+        "0903773001"
+      ],
+      "retrieved_ids_cited": [
+        "0855080009",
+        "0903773001"
+      ],
+      "ungrounded_ids": [],
+      "unsupported_terms": [],
+      "misattributed_terms": [],
+      "names_mentioned": [
+        "Minami",
+        "Frida push up seamless"
+      ],
+      "acknowledges_limits": false,
+      "grounded": true
+    }
+  }
+]

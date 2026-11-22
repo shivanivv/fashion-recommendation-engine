@@ -220,6 +220,17 @@ class ALSRecommender(Recommender):
         return ("A matrix-factorisation model learned a 'taste vector' from your purchases and "
                 "picked items whose vectors best match it.")
 
+    def because_of(self, u: int, item_idxs) -> dict[int, int | None]:
+        """For each recommended item, the past purchase that contributed most to its ALS score
+        (uses implicit's built-in explain(); None for customers without history)."""
+        if self.X.indptr[u + 1] == self.X.indptr[u]:
+            return {int(i): None for i in item_idxs}
+        out, weights = {}, None
+        for i in item_idxs:
+            _, contrib, weights = self.model.explain(u, self.W[u], int(i), user_weights=weights, N=1)
+            out[int(i)] = int(contrib[0][0]) if contrib else None
+        return out
+
     # persistence -------------------------------------------------------------------------
     def save(self, path: Path):
         path = Path(path)
