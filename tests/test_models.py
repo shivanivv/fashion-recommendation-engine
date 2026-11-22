@@ -18,3 +18,15 @@ def test_no_temporal_leakage():
     d = Data()
     assert d.train.t_dat.max() < d.val.t_dat.min()
     assert d.X.sum() == len(d.train)   # matrix built from training rows only
+
+def test_because_of_returns_a_past_purchase():
+    d = Data()
+    m = ALSRecommender.load(ROOT / "models/als", d.X)
+    u = int(np.argmax(d.n_train_tx))
+    recs = m.recommend([u])[0]
+    seen = set(d.X.indices[d.X.indptr[u]:d.X.indptr[u+1]].tolist())
+    because = m.because_of(u, recs)
+    assert set(because) == set(recs.tolist())
+    assert all(v in seen for v in because.values()), "explanation must point to one of the customer's purchases"
+    zero = int(np.where(d.n_train_tx == 0)[0][0])
+    assert all(v is None for v in m.because_of(zero, recs).values())

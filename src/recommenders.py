@@ -227,7 +227,8 @@ class ALSRecommender(Recommender):
             return {int(i): None for i in item_idxs}
         out, weights = {}, None
         for i in item_idxs:
-            _, contrib, weights = self.model.explain(u, self.W[u], int(i), user_weights=weights, N=1)
+            # explain() indexes `user_items` by userid, so pass the single row with userid=0
+            _, contrib, weights = self.model.explain(0, self.W[u], int(i), user_weights=weights, N=1)
             out[int(i)] = int(contrib[0][0]) if contrib else None
         return out
 
